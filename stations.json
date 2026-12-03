@@ -30,12 +30,6 @@
     "url": "https://streamer.radio.co/sb748f24ad/listen"
   },
   {
-    "name": "REGGAE CHILL CAFE",
-    "logo": "",
-    "group": "CHILLOUT",
-    "url": "https://maggie.torontocast.com:2020/stream/reggaechillcafe"
-  },
-  {
     "name": "0 N - Smooth Jazz",
     "logo": "https://www.0nradio.com/logos/0n-smooth-jazz_600x600.jpg",
     "group": "CHILLOUT",
@@ -64,18 +58,6 @@
     "logo": "https://d1iyh67kzf6t3o.cloudfront.net/images/channels/25_Chillout.jpg",
     "group": "CHILLOUT",
     "url": "https://air.radioart.com/fChillout.mp3"
-  },
-  {
-    "name": "Radio Art - Vocal Chillout",
-    "logo": "https://d1iyh67kzf6t3o.cloudfront.net/images/2021channels/107_vocal_chillout_RadioArt.com.webp",
-    "group": "CHILLOUT",
-    "url": "https://air.radioart.com/fVocal_chillout.mp3"
-  },
-  {
-    "name": "Radio Art - Chillout & Tropical",
-    "logo": "https://www.radioart.com/favicon.ico",
-    "group": "CHILLOUT",
-    "url": "https://air.radioart.com/fChillout_and_tropical.mp3"
   },
   {
     "name": "Frisky Chill",
@@ -108,12 +90,6 @@
     "url": "https://stream.epic-lounge.com/ibiza-chillout-lounge"
   },
   {
-    "name": "Epic Lounge - Chillout Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/chillout-lounge"
-  },
-  {
     "name": "Epic Lounge - Nature Sounds",
     "logo": "",
     "group": "LOUNGE",
@@ -126,88 +102,16 @@
     "url": "https://stream.epic-lounge.com/spa-lounge"
   },
   {
-    "name": "Epic Lounge - Beach Club Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/beach-club-lounge"
-  },
-  {
     "name": "Epic Lounge - Dinner Lounge",
     "logo": "https://i.ibb.co/MhFMB2k/Dinner-Lounge.jpg",
     "group": "LOUNGE",
     "url": "https://stream.epic-lounge.com/dinner-lounge"
   },
   {
-    "name": "Epic Lounge - Restaurant Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/restaurant-lounge"
-  },
-  {
-    "name": "Epic Lounge - Cocktail Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/cocktail-lounge"
-  },
-  {
-    "name": "Epic Lounge - Soft House Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/soft-house-lounge"
-  },
-  {
-    "name": "Epic Lounge - Summer Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/summer-lounge"
-  },
-  {
-    "name": "Epic Lounge - Soul Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/soul-lounge"
-  },
-  {
-    "name": "Epic Lounge - Massage Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/massage-lounge"
-  },
-  {
-    "name": "Epic Lounge - Workday Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/workday-lounge"
-  },
-  {
-    "name": "Epic Lounge - Gaming Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/gaming-lounge"
-  },
-  {
-    "name": "Epic Lounge - Poolside Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/poolside-lounge"
-  },
-  {
-    "name": "Epic Lounge - New York Lounge",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://stream.epic-lounge.com/new-york-lounge"
-  },
-  {
-    "name": "Chillofi radio",
+    "name": "Chillofi Radio",
     "logo": "https://chillofi-radio.dez.ovh/img/clofi-logo.jpg",
     "group": "LOFI",
     "url": "https://streams.dez.ovh:8000/radio.mp3"
-  },
-  {
-    "name": "Chillofi Radio: relax & study beats",
-    "logo": "https://chillofi-radio.dez.ovh/img/clofi-logo.jpg",
-    "group": "LOFI",
-    "url": "https://rdstream-0625.dez.ovh:8000/radio.mp3"
   },
   {
     "name": "Lounge Radio Ibiza",
@@ -222,40 +126,10 @@
     "url": "https://cast.mediaonline.net.ua/chillout320"
   },
   {
-    "name": "Lounge FM",
-    "logo": "https://loungefm.com.ua/img/icon-144x144.png",
-    "group": "LOUNGE",
-    "url": "https://cast.mediaonline.net.ua/loungefm320"
-  },
-  {
-    "name": "Luxury Lounge - Late night, Deep sleep & Meditation",
+    "name": "Luxury Lounge",
     "logo": "https://lounge.luxury/img/apple-touch-icon.png",
     "group": "LOUNGE",
     "url": "https://188.40.109.122:8000/ices3"
-  },
-  {
-    "name": "Luxury Lounge - Chillwave & Retrowave",
-    "logo": "https://lounge.luxury/img/apple-touch-icon.png",
-    "group": "LOUNGE",
-    "url": "https://188.40.109.122:8000/ices2"
-  },
-  {
-    "name": "Luxury Lounge - level 2",
-    "logo": "https://lounge.luxury/img/apple-touch-icon.png",
-    "group": "LOUNGE",
-    "url": "https://188.40.109.122:8000/ices"
-  },
-  {
-    "name": "lounge-radio.com",
-    "logo": "https://lounge-radio.com/wp-content/uploads/fbrfg/apple-touch-icon.png",
-    "group": "LOUNGE",
-    "url": "https://fr1.streamhosting.ch/lounge128.mp3"
-  },
-  {
-    "name": "LOUNGE-RADIO.COM - swiss made",
-    "logo": "https://lounge-radio.com/images/lounge-radio_logo.png",
-    "group": "LOUNGE",
-    "url": "https://player.streamhosting.ch/lounge64.aac"
   },
   {
     "name": "Chillout CROOZE",
@@ -264,58 +138,16 @@
     "url": "https://streams.crooze.fm:8006/stream/1/"
   },
   {
-    "name": "PerfectMoods – 24/7 Quality Lounge",
-    "logo": "https://perfectmoods.nl/favicon.ico",
-    "group": "LOUNGE",
-    "url": "https://www.radioking.com/play/perfectmoods/104227"
-  },
-  {
     "name": "Nordic Chillout Radio",
     "logo": "https://nordichilloutradio.com/wp-content/themes/nordichillout/media/apple-touch-icon.png",
     "group": "CHILLOUT",
     "url": "https://play.radioking.io/nordic-chillout-radio/736489"
   },
   {
-    "name": "Nordic Chillout Indie",
-    "logo": "https://indie.nordichilloutradio.com/wp-content/themes/indie-chillout-main/media/apple-touch-icon.png",
-    "group": "CHILLOUT",
-    "url": "https://listen.radioking.com/radio/768542/stream/835766"
-  },
-  {
     "name": "Sunset Chillout Lounge",
     "logo": "https://sunsetchilloutlounge.com/wp-content/uploads/2023/04/sunrise_sunset_captions_puns_quotes_instagram-7-300x225.jpg",
     "group": "CHILLOUT",
     "url": "https://listen.radioking.com/radio/571682/stream/631712"
-  },
-  {
-    "name": "SENSUAL LOUNGE RADIO",
-    "logo": "",
-    "group": "LOUNGE",
-    "url": "https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069"
-  },
-  {
-    "name": "The River Of Calm",
-    "logo": "https://play-lh.googleusercontent.com/HT2ucrf6Yvsfvt1yHz0TxD7JlMcj7-RhF4k6mkDISMesN0_rWv26av2NdURuakftH2U",
-    "group": "RELAX",
-    "url": "https://listen.radioking.com/radio/49831/stream/86743"
-  },
-  {
-    "name": "La Radio du bord de l’eau",
-    "logo": "https://image.radioking.io/radios/181657/logo/098b1c15-74cf-4638-b264-517fb9b06eac.jpeg",
-    "group": "LOUNGE",
-    "url": "https://listen.radioking.com/radio/181657/stream/223420"
-  },
-  {
-    "name": "Deluxe Radio Bulgaria",
-    "logo": "https://radiomaxxfm.com/wp-content/uploads/2021/09/deluxe.png",
-    "group": "LOUNGE",
-    "url": "https://play.radiomaxxfm.com/deluxe-high"
-  },
-  {
-    "name": "SKGLOBE.NET | SENSES",
-    "logo": "",
-    "group": "CHILLOUT",
-    "url": "https://smartstream.link/senses"
   },
   {
     "name": "Auralis Radio",
@@ -334,12 +166,6 @@
     "logo": "https://paradisehunter.de/phunter07_512.png",
     "group": "CHILLOUT",
     "url": "https://radio.paradisehunter.de/listen/chillout/radio.mp3"
-  },
-  {
-    "name": "dewoq Radio",
-    "logo": "",
-    "group": "CHILLOUT",
-    "url": "https://radio.dewoq.ru/listen/dewoq_radio/radio.mp3"
   },
   {
     "name": "Flowstate Chill Radio",
@@ -390,19 +216,13 @@
     "url": "https://79.111.14.76:8002/chillout"
   },
   {
-    "name": "Radio Caprice - New Age",
-    "logo": "http://radcap.ru/apple-touch-icon.png",
-    "group": "NEW AGE",
-    "url": "https://79.120.77.11:8000/newage"
-  },
-  {
     "name": "Psyndora Chillout",
     "logo": "https://www.psyndora.com/images/favicon-192x192.png",
     "group": "PSYCHILL",
     "url": "https://cast.magicstreams.gr/sc/psychill/stream"
   },
   {
-    "name": "Radio Schizoid - Chillout / Ambient",
+    "name": "Radio Schizoid - Chillout",
     "logo": "https://www.radio.de/300/schizoidchillout.png",
     "group": "AMBIENT",
     "url": "https://94.130.113.214:8000/chill"
@@ -414,76 +234,22 @@
     "url": "https://hirschmilch.de:7501/chillout.mp3"
   },
   {
-    "name": "Hirschmilch Radio",
-    "logo": "https://hirschmilch.de/favicon-228.png",
-    "group": "AMBIENT",
-    "url": "https://hirschmilch.de:7001/chillout.mp3"
-  },
-  {
     "name": "a.m. ambient",
     "logo": "https://d3rt1990lpmkn.cloudfront.net/640/0634887695e4eae902001f7a0043fabf315ca85137b2bc48b0f7bc471027db292203d32bf423475d5d684fa192549c8167a024502282748d7082779ba7e53d4d6ea32ef5b8b2ab1dccd5c8d6b75db291",
     "group": "AMBIENT",
     "url": "https://radio.stereoscenic.com/ama-h"
   },
   {
-    "name": "Ambient Modern",
-    "logo": "https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png",
-    "group": "AMBIENT",
-    "url": "https://s.stereoscenic.com/mod-h.pls"
-  },
-  {
-    "name": "Epic Classical - Classical Chillout",
+    "name": "Epic Classical - Chillout",
     "logo": "",
     "group": "CLASSICAL",
     "url": "https://stream.epic-classical.com/classical-chillout"
   },
   {
-    "name": "Epic Classical - Classical Relax",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-relax"
-  },
-  {
-    "name": "Epic Classical - Classical Piano",
+    "name": "Epic Classical - Piano",
     "logo": "",
     "group": "CLASSICAL",
     "url": "https://stream.epic-classical.com/classical-piano"
-  },
-  {
-    "name": "Epic Classical - Classical Meditation",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-meditation"
-  },
-  {
-    "name": "Epic Classical - Classical Coffee Bar",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-coffee-bar"
-  },
-  {
-    "name": "Epic Classical - Classical Study",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-study"
-  },
-  {
-    "name": "Epic Classical - Classical Lounge",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-lounge"
-  },
-  {
-    "name": "Epic Classical - Classical Sunrise",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-sunrise"
-  },
-  {
-    "name": "Epic Classical - Classical Hotel Lounge",
-    "logo": "",
-    "group": "CLASSICAL",
-    "url": "https://stream.epic-classical.com/classical-hotel-lounge"
   },
   {
     "name": "1LIVE Chillout",
@@ -498,12 +264,6 @@
     "url": "https://cast.egofm.de/egofmchillout.mp3"
   },
   {
-    "name": "egofm Chillout",
-    "logo": "https://streams.egofm.de/img/APP Patch_CHILLOUT_500px.png",
-    "group": "CHILLOUT",
-    "url": "https://streams.egofm.de/egoCHILLOUT-hq"
-  },
-  {
     "name": "Antenne Vorarlberg Chillout",
     "logo": "",
     "group": "CHILLOUT",
@@ -516,22 +276,10 @@
     "url": "https://s7-webradio.antenne.de/chillout"
   },
   {
-    "name": "Chillout Antenne",
-    "logo": "https://www.antenne.de/media/cache/3/version/150227/digital-2000w-v1.jpg/b35a9ef636ada6d3.webp",
-    "group": "CHILLOUT",
-    "url": "https://s2-webradio.antenne.de/chillout/stream/mp3"
-  },
-  {
     "name": "REYFM - #chillout",
     "logo": "https://www.reyfm.de/favicon.png",
     "group": "CHILLOUT",
     "url": "https://listen.reyfm.de/chillout_192kbps.mp3"
-  },
-  {
-    "name": "RauteMusik COFFEE-MUSIC",
-    "logo": "https://rm.fm/favicon.ico",
-    "group": "LOUNGE",
-    "url": "https://streams.rautemusik.fm/coffee-music/mp3-192/"
   },
   {
     "name": "RauteMusik Lounge",
@@ -540,142 +288,10 @@
     "url": "https://lounge-high.rautemusik.fm/"
   },
   {
-    "name": "Technolovers - Lounge",
-    "logo": "https://i.ibb.co/mFjn8LB/TL-Melodic-House-Techno-png.jpg",
-    "group": "LOUNGE",
-    "url": "https://stream.technolovers.fm/lounge"
-  },
-  {
     "name": "Technolovers - Melodic House & Techno",
     "logo": "https://i.ibb.co/mFjn8LB/TL-Melodic-House-Techno-png.jpg",
     "group": "MELODIC HOUSE",
     "url": "https://stream.technolovers.fm/melodic-house-techno"
-  },
-  {
-    "name": "Technolovers - Ibiza House",
-    "logo": "https://i.ibb.co/mFjn8LB/TL-Melodic-House-Techno-png.jpg",
-    "group": "HOUSE",
-    "url": "https://stream.technolovers.fm/ibiza-house"
-  },
-  {
-    "name": "0R - Deep House",
-    "logo": "https://i.ibb.co/Y7PzyGxb/Deep-House-TL.png",
-    "group": "DEEP HOUSE",
-    "url": "https://0nlineradio.radioho.st/technolovers-deep-house"
-  },
-  {
-    "name": "0R - Beach Club Lounge",
-    "logo": "https://i.ibb.co/j9rLGNvn/Beach-club-lounge.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-beach-club-lounge"
-  },
-  {
-    "name": "0R - Coffee Lounge",
-    "logo": "https://i.ibb.co/LDb4Ctnb/COFFEE-LOUNGE.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-coffee-bar-lounge"
-  },
-  {
-    "name": "0R - Hotel Lounge",
-    "logo": "https://i.ibb.co/GLkKPMc/Hotel-Lounge.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-hotel-lounge"
-  },
-  {
-    "name": "0R - Dinner Lounge",
-    "logo": "https://i.ibb.co/JjYRX77z/Dinner-Lounge.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-dinner-lounge"
-  },
-  {
-    "name": "0R - Restaurant Lounge",
-    "logo": "https://i.ibb.co/xKZ5J8jt/Restaurant-Lounge.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-restaurant-lounge"
-  },
-  {
-    "name": "0R - Spa Lounge",
-    "logo": "https://i.ibb.co/nMy1KKtY/SPA-LOUNGE.png",
-    "group": "LOUNGE",
-    "url": "https://0nlineradio.radioho.st/lounge-spa-lounge"
-  },
-  {
-    "name": "0R - Soft House",
-    "logo": "https://i.ibb.co/S7ZpK6VV/Soft-House.png",
-    "group": "HOUSE",
-    "url": "https://0nlineradio.radioho.st/lounge-soft-house-lounge"
-  },
-  {
-    "name": "0R - Nature Relax",
-    "logo": "https://i.ibb.co/NgtLbFs6/Nature-Relax-Sound.png",
-    "group": "RELAX",
-    "url": "https://0nlineradio.radioho.st/lounge-nature-sounds"
-  },
-  {
-    "name": "0R - Music for Sleep",
-    "logo": "https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png",
-    "group": "RELAX",
-    "url": "https://0nlineradio.radioho.st/classical-classical-music-for-sleep"
-  },
-  {
-    "name": "0R - Classical Hotel Lounge",
-    "logo": "https://i.ibb.co/ZRZdcBkj/Classical-Hotel-Lounge.png",
-    "group": "CLASSICAL",
-    "url": "https://0nlineradio.radioho.st/classical-classical-hotel-lounge"
-  },
-  {
-    "name": "0nlineradio LO-FI",
-    "logo": "",
-    "group": "LOFI",
-    "url": "https://stream.0nlineradio.com/lo-fi"
-  },
-  {
-    "name": "0nlineradio CHILLOUT",
-    "logo": "",
-    "group": "CHILLOUT",
-    "url": "https://stream.0nlineradio.com/chillout"
-  },
-  {
-    "name": "I love the beach",
-    "logo": "https://www.ilovemusic.de/favicon.ico",
-    "group": "CHILLOUT",
-    "url": "https://www.ilovemusic.de/ilovethebeach.m3u"
-  },
-  {
-    "name": "i love radio - chill",
-    "logo": "https://cdn-radiotime-logos.tunein.com/s189303q.png",
-    "group": "CHILLOUT",
-    "url": "https://stream02.iloveradio.de/iloveradio10.mp3"
-  },
-  {
-    "name": "I Love Radio - Chillout Beats",
-    "logo": "",
-    "group": "CHILLOUT",
-    "url": "https://play.ilovemusic.de/ilovechilloutbeats"
-  },
-  {
-    "name": "24/7 Lounge Radio",
-    "logo": "https://www.247onlineradio.com/wp-content/uploads/2023/04/247-Lounge-Radio.jpg",
-    "group": "LOUNGE",
-    "url": "https://ec3.yesstreaming.net:3665/stream"
-  },
-  {
-    "name": "24/7 Cool Radio",
-    "logo": "https://www.247onlineradio.com/wp-content/uploads/2023/04/247-Cool-Radio.jpg",
-    "group": "LOUNGE",
-    "url": "https://ec3.yesstreaming.net:3665/stream"
-  },
-  {
-    "name": "24/7 Online Radio",
-    "logo": "https://usercontent.one/wp/www.247onlineradio.com/wp-content/uploads/2020/02/247-Online-Radio-Station-Logo.jpg",
-    "group": "LOUNGE",
-    "url": "https://ec3.yesstreaming.net:3585/stream"
-  },
-  {
-    "name": "Time 2 Chill Radio",
-    "logo": "https://static.wixstatic.com/media/55ed4f_f43016b1c5784b71b344cd4504914340~mv2.png/v1/crop/x_0,y_342,w_1920,h_1376/fill/w_548,h_396,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/hammock-icon_edited.png",
-    "group": "CHILLOUT",
-    "url": "https://ec6.yesstreaming.net:3615/stream"
   },
   {
     "name": "SBS Chill",
@@ -694,12 +310,5 @@
     "logo": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
     "group": "CHILLOUT",
     "url": "https://media-ssl.musicradio.com/SmoothChill"
-  },
-  {
-    "name": "Chill Mode Radio (USA)",
-    "logo": "https://www.liveradio.ie/files/images/120326/resized/180x172c/cayman_chill_lounge.jpg",
-    "group": "CHILLOUT",
-    "url": "https://usa14.fastcast4u.com/proxy/chillmode?mp=/1"
-  },
-  {
-   
+  }
+]
