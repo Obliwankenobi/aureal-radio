@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chillout Radio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="player">
+    <div class="cover-wrap">
+      <img id="cover" src="" alt="">
+      <div class="live-badge">LIVE</div>
+    </div>
+
+    <h1 id="name">Выберите станцию</h1>
+    <p id="group" class="group"></p>
+
+    <audio id="audio" preload="none"></audio>
+
+    <div class="controls">
+      <button id="prev" title="Предыдущая">⏮</button>
+      <button id="play" title="Play/Pause">▶</button>
+      <button id="next" title="Следующая">⏭</button>
+      <button id="shuffle" title="Случайная станция">🎲</button>
+    </div>
+
+    <p id="status" class="status">Загрузка списка…</p>
+
+    <details class="list-wrap">
+      <summary>Все станции (<span id="count">0</span>)</summary>
+      <ul id="list"></ul>
+    </details>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
