@@ -110,10 +110,10 @@ async function playStation(i) {
     : 'Загрузка: ' + s.name;
 
   try {
-    // 1. Останавливаем и выгружаем предыдущий поток
+    // 1. Останавливаем текущий поток (если есть)
     try {
       await NativeAudio.stop({ assetId: ASSET_ID });
-      await NativeAudio.unload({ assetId: ASSET_ID });
+      // Не вызываем unload, чтобы не сбрасывать настройки уведомления
     } catch (e) {
       // Игнорируем, если предыдущего не было
     }
@@ -198,9 +198,18 @@ playBtn.addEventListener('click', async () => {
   }
 
   try {
-    const playingState = await NativeAudio.isPlaying({ assetId: ASSET_ID });
+    // Безопасная проверка состояния. Плагин в разных версиях возвращает разное.
+    let playing = false;
+    try {
+      const state = await NativeAudio.isPlaying({ assetId: ASSET_ID });
+      // Если вернулся объект с полем isPlaying — берем его. Если вернулся boolean — берем его.
+      playing = (typeof state === 'object' && state !== null) ? state.isPlaying : state;
+    } catch (e) {
+      // Если метод упал, полагаемся на наш флаг
+      playing = isPlaying;
+    }
     
-    if (playingState.isPlaying) {
+    if (playing) {
       await NativeAudio.pause({ assetId: ASSET_ID });
       isPlaying = false;
       playBtn.textContent = '▶';
